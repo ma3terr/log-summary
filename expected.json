@@ -1,0 +1,12 @@
+{
+  "levels": {
+    "error": 2,
+    "info": 1
+  },
+  "errors": [
+    [
+      "timeout",
+      2
+    ]
+  ]
+}

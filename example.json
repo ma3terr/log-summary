@@ -1,0 +1,13 @@
+[
+  {
+    "level": "error",
+    "message": "timeout"
+  },
+  {
+    "level": "info"
+  },
+  {
+    "level": "error",
+    "message": "timeout"
+  }
+]
